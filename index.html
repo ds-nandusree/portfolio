@@ -683,7 +683,7 @@
 <section id="hero">
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
-  <div class="hero-number">PORTFOLIO · 2025</div>
+  <div class="hero-number">PORTFOLIO · 2026</div>
 
   <div style="position: relative; z-index: 1;">
     <p class="hero-tag">AI & Data Analytics Engineer</p>
@@ -705,7 +705,7 @@
       <div class="stat-label">CGPA</div>
     </div>
     <div>
-      <div class="stat-num">3+</div>
+      <div class="stat-num">4+</div>
       <div class="stat-label">Internships</div>
     </div>
     <div>
@@ -738,8 +738,8 @@
       </div>
       <div class="about-body reveal">
         <p>I'm Diguvasadum Nandusree — a CSE student with a deep passion for Artificial Intelligence, Machine Learning, and Data Analytics. I love turning raw data into meaningful insights and building AI systems that solve real problems.</p>
-        <p>My journey spans predictive modeling, NLP-based applications, and health-tech AI — from detecting fake news to designing wearable systems for early stroke detection during sleep.</p>
-        <p>Through internships at CDHPM, Deloitte (Forage), and YHills, I've sharpened my ability to work with real-world datasets, apply structured analytical thinking, and contribute to innovative, impact-driven projects.</p>
+        <p>My journey spans predictive modeling, NLP-based applications, health-tech AI, and environmental forecasting — from detecting fake news to designing wearable systems for early stroke detection, to predicting heat-stress events using Automatic Weather Station data.</p>
+        <p>Through internships at NARL (Dept. of Space, Govt. of India), CDHPM, Deloitte (Forage), and YHills, I've sharpened my ability to work with real-world datasets, apply structured analytical thinking, and contribute to innovative, impact-driven projects.</p>
         <p>Currently seeking internship opportunities to grow as an AI Engineer or Data Analyst — ready to bring both technical depth and creative problem-solving to every challenge.</p>
       </div>
     </div>
@@ -829,6 +829,17 @@
     <div class="exp-timeline">
 
       <div class="exp-item reveal">
+        <div class="exp-period">May 2026 — Jun 2026</div>
+        <div class="exp-company">NARL</div>
+        <div class="exp-role">Machine Learning Intern · Dept. of Space, Govt. of India</div>
+        <ul class="exp-bullets">
+          <li>Developed a hybrid ensemble machine learning framework (Random Forest Regressor + HistGradientBoostingRegressor) to forecast Heat Index and predict heat-stress events from Automatic Weather Station data, achieving <strong style="color:var(--gold);">90% heat-stress risk-category prediction accuracy</strong> (MAE: 0.2162°C, RMSE: 0.3059°C).</li>
+          <li>Engineered a 7-feature temporal dataset through data preprocessing and Heat Index computation, with dynamic hyperparameter adaptation for robust prediction across varying dataset sizes.</li>
+          <li>Collaborated with scientists under the guidance of Dr. S. Satheesh Kumar on an AI-driven environmental analytics project supporting heat-wave early-warning and climate risk decision-making.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item reveal">
         <div class="exp-period">May 2025 — Jun 2025</div>
         <div class="exp-company">CDHPM</div>
         <div class="exp-role">AI & Health Management Intern</div>
@@ -868,6 +879,40 @@
 <section id="projects">
   <div class="section-inner">
     <div class="section-label">04 — Projects</div>
+    <div class="project-card reveal" style="margin-bottom:40px;">
+      <div class="project-label">NLP · ESG Analytics · Team Project · Deployed</div>
+      <h3 class="project-title">ESG Greenwashing Detector</h3>
+      <p class="project-desc">An end-to-end NLP pipeline that scores corporate ESG reports for language specificity, flagging <strong style="color:var(--gold);">vague, promotional claims</strong> versus concrete, verifiable disclosures. Built and validated across 9 real ESG reports spanning 4 industry sectors, with a rule-based (v1) and a TF-IDF + Logistic Regression (v2) classifier compared head-to-head — v2 achieved <strong style="color:var(--gold);">90% classification accuracy</strong>. Deployed as an interactive Streamlit dashboard for live report analysis.</p>
+      <div class="project-tech">
+        <span class="tech-pill">Python</span>
+        <span class="tech-pill">NLP</span>
+        <span class="tech-pill">TF-IDF</span>
+        <span class="tech-pill">Scikit-Learn</span>
+        <span class="tech-pill">pdfplumber</span>
+        <span class="tech-pill">Streamlit</span>
+      </div>
+      <div style="margin-top:28px;display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="https://esg-greenwashing-detector-jthojpz3pfg93jhcpetr3x.streamlit.app/" target="_blank" style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:0.15em;color:var(--gold);border:1px solid rgba(201,168,76,0.4);padding:10px 22px;text-decoration:none;">🔗 Live Demo</a>
+        <a href="https://github.com/ds-nandusree/esg-greenwashing-detector" target="_blank" style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:0.15em;color:rgba(245,240,232,0.6);border:1px solid rgba(245,240,232,0.15);padding:10px 22px;text-decoration:none;">💻 GitHub</a>
+      </div>
+    </div>
+    <div class="project-card reveal" style="margin-bottom:40px;">
+      <div class="project-label">Machine Learning · Healthcare · Deployed</div>
+      <h3 class="project-title">HeartCare AI</h3>
+      <p class="project-desc">An end-to-end machine learning web application for cardiovascular disease risk prediction, enabling <strong style="color:var(--gold);">real-time predictive analytics</strong> from 13 clinical parameters. A Random Forest Classifier achieves <strong style="color:var(--gold);">88.33% accuracy</strong> through rigorous data preprocessing and feature engineering, with interactive Plotly visualizations for clear, patient-friendly risk insights.</p>
+      <div class="project-tech">
+        <span class="tech-pill">Python</span>
+        <span class="tech-pill">Scikit-Learn</span>
+        <span class="tech-pill">Streamlit</span>
+        <span class="tech-pill">Pandas</span>
+        <span class="tech-pill">NumPy</span>
+        <span class="tech-pill">Plotly</span>
+      </div>
+      <div style="margin-top:28px;display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="https://heartcare-ai-ifwcvhptdlwbxhcyemmutn.streamlit.app/" target="_blank" style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:0.15em;color:var(--gold);border:1px solid rgba(201,168,76,0.4);padding:10px 22px;text-decoration:none;">🔗 Live Demo</a>
+        <a href="https://github.com/ds-nandusree/HeartCare-AI" target="_blank" style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:0.15em;color:rgba(245,240,232,0.6);border:1px solid rgba(245,240,232,0.15);padding:10px 22px;text-decoration:none;">💻 GitHub</a>
+      </div>
+    </div>
     <div class="project-card reveal" style="margin-bottom:40px;">
       <div class="project-label">NLP · ATS Tools · Deployed</div>
       <h3 class="project-title">AI Resume Parser & ATS Analyzer</h3>
@@ -933,36 +978,36 @@
       <div class="ach-item reveal">
         <div class="ach-num">04</div>
         <div class="ach-content">
-          <h4>System Design — MAANG Approach</h4>
-          <p>Completed a structured course on how to approach system design problems at scale, following MAANG methodologies.</p>
-        </div>
-      </div>
-      <div class="ach-item reveal">
-        <div class="ach-num">05</div>
-        <div class="ach-content">
           <h4>Software Testing Workshop</h4>
           <p>Hands-on workshop on software testing tools with real-time testing practices and quality assurance techniques.</p>
         </div>
       </div>
       <div class="ach-item reveal">
-        <div class="ach-num">06</div>
+        <div class="ach-num">05</div>
         <div class="ach-content">
           <h4>Academic Excellence</h4>
           <p>Maintaining a stellar 9.82 CGPA in B.Tech CSE at The Apollo University — top of the cohort.</p>
         </div>
       </div>
       <div class="ach-item reveal">
-        <div class="ach-num">07</div>
+        <div class="ach-num">06</div>
         <div class="ach-content">
           <h4>NPTEL – Data Science for Engineers <span style="color:var(--gold);">· Elite</span></h4>
           <p>IIT Madras — Elite certification covering data analysis, statistics, and core data science foundations for engineers.</p>
         </div>
       </div>
       <div class="ach-item reveal">
-        <div class="ach-num">08</div>
+        <div class="ach-num">07</div>
         <div class="ach-content">
           <h4>NPTEL – Machine Learning <span style="color:var(--gold);">· Elite</span></h4>
           <p>IIT Kharagpur — Elite certification covering core machine learning algorithms, theory, and practical implementation.</p>
+        </div>
+      </div>
+      <div class="ach-item reveal">
+        <div class="ach-num">08</div>
+        <div class="ach-content">
+          <h4>Teliport Season 3 <span style="color:var(--gold);">· Tata Elxsi</span></h4>
+          <p>Certificate of Participation as part of Team Nova, representing The Apollo University in Teliport Season 3, organized by Tata Elxsi (June 2026).</p>
         </div>
       </div>
     </div>
@@ -1006,7 +1051,7 @@
 <!-- FOOTER -->
 <footer>
   <div class="footer-name">Diguvasadum Nandusree</div>
-  <div class="footer-copy">© 2025 · AI & Data Analytics Enthusiast · Andhra Pradesh, India</div>
+  <div class="footer-copy">© 2026 · AI & Data Analytics Enthusiast · Andhra Pradesh, India</div>
 </footer>
 
 <script>
